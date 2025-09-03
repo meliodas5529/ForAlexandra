@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="/css/c.css">
+</head>
+<body>
+<header class="header">
+    <h1>🌤 Weather Dashboard</h1>
+    <button class="theme-toggle">🌙</button>
+  </header>
+
+  <main class="main-content">
+    <section class="search-section">
+      <div class="search-container">
+        <input type="text" class="search-input" placeholder="Введите город...">
+        <button class="search-btn">🔍 Поиск</button>
+      </div>
+    </section>
+
+    <section class="current-weather">
+      <h2>Текущая погода</h2>
+      <div class="weather-card">
+        <div class="weather-icon">☀️</div>
+        <div class="weather-info">
+          <p class="city-name">Москва</p>
+          <p class="temperature">+18°C</p>
+          <p class="weather-desc">Солнечно</p>
+          <p class="details">Влажность: 65% | Ветер: 3 м/с</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="forecast">
+      <h2>Прогноз на 5 дней</h2>
+      <div class="forecast-cards">
+        <div class="forecast-card">
+          <p class="day">Пн</p>
+          <span class="forecast-icon">🌤</span>
+          <p class="forecast-temp">+20°C</p>
+        </div>
+        <div class="forecast-card">
+          <p class="day">Вт</p>
+          <span class="forecast-icon">🌧</span>
+          <p class="forecast-temp">+17°C</p>
+        </div>
+        <div class="forecast-card">
+          <p class="day">Ср</p>
+          <span class="forecast-icon">☁️</span>
+          <p class="forecast-temp">+19°C</p>
+        </div>
+        <div class="forecast-card">
+          <p class="day">Чт</p>
+          <span class="forecast-icon">⛈</span>
+          <p class="forecast-temp">+16°C</p>
+        </div>
+        <div class="forecast-card">
+          <p class="day">Пт</p>
+          <span class="forecast-icon">🌤</span>
+          <p class="forecast-temp">+21°C</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites">
+      <div class="favorites-header">
+        <h2>Избранные города</h2>
+        <button class="edit-favorites">✎</button>
+      </div>
+      <ul class="favorites-list">
+        <li class="favorite-item">
+          <span>Москва</span>
+          <button class="favorite-remove">×</button>
+        </li>
+        <li class="favorite-item">
+          <span>Санкт-Петербург</span>
+          <button class="favorite-remove">×</button>
+        </li>
+        <li class="favorite-item">
+          <span>Новосибирск</span>
+          <button class="favorite-remove">×</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+<script src="/j/j.js"></script>
+</body>
+</html>
